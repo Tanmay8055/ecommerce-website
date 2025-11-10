@@ -1,0 +1,37 @@
+{
+  "name": "e-commerce-app",
+  "version": "1.0.0",
+  "description": "A fully functional e-commerce website that allows users to explore products, view product details, and manage a shopping cart.",
+  "main": "src/App.tsx",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@chakra-ui/react": "^3.29.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "axios": "^0.21.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "mongoose": "^8.19.3",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "4.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.0",
+    "@types/react-dom": "^17.0.0",
+    "typescript": "^4.1.2"
+  },
+  "keywords": [
+    "e-commerce",
+    "react",
+    "shopping cart"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
